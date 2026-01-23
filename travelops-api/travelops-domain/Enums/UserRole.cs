@@ -1,0 +1,8 @@
+namespace TravelOps.Domain.Enums;
+
+public enum UserRole
+{
+    Requester = 1,
+    Supervisor = 2,
+    Admin = 3
+}

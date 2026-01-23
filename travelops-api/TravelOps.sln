@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelOps.Api", "travelops-api\TravelOps.Api.csproj", "{FB42086D-097C-4F48-B54F-6AA46DAB7604}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelOps.Application", "travelops-application\TravelOps.Application.csproj", "{E340ABEE-43AE-4DC5-8C0D-820A549C9780}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelOps.Domain", "travelops-domain\TravelOps.Domain.csproj", "{3EABD8E8-64FC-4D00-A791-9FCB84102940}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelOps.Infrastructure", "travelops-infrastructure\TravelOps.Infrastructure.csproj", "{63A4FCF6-1F86-4C2B-99EC-5A76BEF44470}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB42086D-097C-4F48-B54F-6AA46DAB7604}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB42086D-097C-4F48-B54F-6AA46DAB7604}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB42086D-097C-4F48-B54F-6AA46DAB7604}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB42086D-097C-4F48-B54F-6AA46DAB7604}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E340ABEE-43AE-4DC5-8C0D-820A549C9780}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E340ABEE-43AE-4DC5-8C0D-820A549C9780}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E340ABEE-43AE-4DC5-8C0D-820A549C9780}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E340ABEE-43AE-4DC5-8C0D-820A549C9780}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EABD8E8-64FC-4D00-A791-9FCB84102940}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EABD8E8-64FC-4D00-A791-9FCB84102940}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EABD8E8-64FC-4D00-A791-9FCB84102940}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EABD8E8-64FC-4D00-A791-9FCB84102940}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63A4FCF6-1F86-4C2B-99EC-5A76BEF44470}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63A4FCF6-1F86-4C2B-99EC-5A76BEF44470}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63A4FCF6-1F86-4C2B-99EC-5A76BEF44470}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63A4FCF6-1F86-4C2B-99EC-5A76BEF44470}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
